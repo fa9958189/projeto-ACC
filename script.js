@@ -30,7 +30,14 @@ function toggleSidebar() {
         // Redirecionar o usuário para o link do Instagram
         window.location.href = linkInstagram;
 }
+        // Função para alternar a visibilidade do texto
+        function toggleVisibility() {
+            var textoElement = document.querySelector('.texto2');
+            textoElement.style.visibility = (textoElement.style.visibility === 'visible') ? 'hidden' : 'visible';
+        }
 
+        // Configurar um intervalo para chamar a função a cada 500 milissegundos (0,5 segundos)
+        setInterval(toggleVisibility, 500);
 
 
 

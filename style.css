@@ -43,6 +43,18 @@ footer {
     text-align: center;
     padding: 10px;
 }
+.perfil {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.perfil img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+}
 img {
     max-width: 100%;
     height: auto;
@@ -54,9 +66,10 @@ img {
     background-color:  black; /* Cor de fundo padrão */
     color: white;
     padding: 2px;
-    transition: background-color 0.3s ease; /* Efeito de transição de cor */
-    
-    
+    transition: background-color 0.3s ease; /* Efeito de transição de cor */    
+}
+.texto2{
+    visibility: hidden;
 }
 
 /* Estilize a div com a classe "texto" ao passar o mouse sobre ela */
