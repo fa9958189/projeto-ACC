@@ -38,7 +38,20 @@ function toggleSidebar() {
 
         // Configurar um intervalo para chamar a função a cada 500 milissegundos (0,5 segundos)
         setInterval(toggleVisibility, 500);
-
-
+        function mostrarPopup() {
+            document.getElementById("meuPopup").style.display = "block";
+          }
+          
+          function fecharPopup() {
+            document.getElementById("meuPopup").style.display = "none";
+          }
+          
+          // Fechar o pop-up se o usuário clicar fora dele
+          window.onclick = function(event) {
+            var popup = document.getElementById("meuPopup");
+            if (event.target == popup) {
+              popup.style.display = "none";
+            }
+          };
 
 
