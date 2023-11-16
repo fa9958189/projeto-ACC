@@ -74,11 +74,11 @@ img {
 
 /* Estilize a div com a classe "texto" ao passar o mouse sobre ela */
 .texto:hover {
-    background-color: rgb(0, 73, 0); /* Cor de fundo ao passar o mouse */
+    background-color: blue; /* Cor de fundo ao passar o mouse */
     color: #fff; /* Cor do texto ao passar o mouse */
 }
 .borda {
-    border: 3px solid rgb(0, 73, 0);
+    border: 3px solid blue;
     padding: 40px; /* Adicione preenchimento para criar um espaço entre a borda e o conteúdo */
   }
 
@@ -94,7 +94,7 @@ input, textarea {
 }
 
 input[type="submit"] {
-    background-color: rgb(0, 73, 0);
+    background-color: blue;
     color: white;
     border: none;
     padding: 10px 20px;
@@ -105,13 +105,13 @@ input[type="submit"] {
 
 }
 .lock{
-    background-color: rgb(0, 73, 0) ;
+    background-color: blue ;
     color:white;
 }
 .moving-line {
     width: 80px; /* Comece com largura zero */
     height: 50px; /* Altura da linha */
-    background-color: rgb(0, 73, 0); /* Cor da linha */
+    background-color: blue; /* Cor da linha */
     position: relative; /* Posição absoluta para animar */
     top: 15;
     left: 20;
