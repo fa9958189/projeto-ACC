@@ -63,8 +63,8 @@ img {
   }
   .texto {
     text-align: center;
-    background-color:  black; /* Cor de fundo padrão */
-    color: white;
+    background-color:  white; /* Cor de fundo padrão */
+    color: black;
     padding: 2px;
     transition: background-color 0.3s ease; /* Efeito de transição de cor */    
 }
