@@ -187,4 +187,21 @@ input[type="submit"] {
         height: 100%; /* Para garantir que o vídeo ocupe 100% da altura da div */
       }
 
-
+      .dragon video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        min-width: 100%;
+        min-height: 100%;
+        object-fit: cover;
+        z-index: -1;
+    }
+        .dragon {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            
+        }
+.cor{
+    background-color: #fff;
+}
