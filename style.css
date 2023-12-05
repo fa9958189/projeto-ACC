@@ -193,3 +193,18 @@ input[type="submit"] {
 .cor{
     background-color: #fff;
 }
+.patrocinador-banner {
+    background-color: black;
+    border: 2px solid blue;
+    color: white;
+    height: 80vh;
+    text-align: center;
+    margin-bottom: 20px; /* Espaçamento inferior para não sobrepor o conteúdo */
+}
+
+
+.patrocinador-banner a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
