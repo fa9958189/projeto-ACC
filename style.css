@@ -194,17 +194,23 @@ input[type="submit"] {
     background-color: #fff;
 }
 .patrocinador-banner {
+    background-image: url('/fotos/folhas.svg'); /* Substitua pelo caminho da sua imagem */
+    background-size: cover; /* Ajusta o tamanho da imagem para cobrir toda a div */
+    background-position: center; /* Centraliza a imagem na div */
+    background-repeat: no-repeat; /* Evita a repetição da imagem */
     background-color: black;
     border: 2px solid blue;
     color: white;
-    height: 80vh;
+    height: 60vh;
     text-align: center;
-    margin-bottom: 20px; /* Espaçamento inferior para não sobrepor o conteúdo */
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
-
 
 .patrocinador-banner a {
     color: white;
     text-decoration: none;
     font-weight: bold;
 }
+
+
