@@ -4,7 +4,7 @@ function toggleSidebar() {
 }
     function enviarMensagemWhatsApp() {
         // Número de telefone no formato internacional (no exemplo, +55 63 9203-6652)
-        var numeroTelefone = '557999434444';
+        var numeroTelefone = '5579981109633';
 
         // Mensagem opcional
         var mensagem = 'Olá, estou entrando em contato pelo site.';
